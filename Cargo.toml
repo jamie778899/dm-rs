@@ -8,6 +8,7 @@ repository = "https://github.com/jamie778899/dm-rs"
 readme = "README.md"
 keywords = ["dameng", "dm8", "database"]
 categories = ["database"]
+exclude = [".github", "tests"]
 
 [lib]
 name = "dm"
