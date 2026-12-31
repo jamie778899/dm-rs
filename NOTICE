@@ -1,0 +1,10 @@
+dm-rs
+Copyright 2026 jamie778899
+
+This product includes software developed from dm-rust 0.1.1
+(https://github.com/daxiangme/dm-rust), licensed under the Apache License 2.0.
+
+The protocol, login, query and TLS code was modified: streaming fetch,
+strict character-set decoding, native-tls, SM4 message encryption and
+GM SSL (TLCP) were added; bind parameters, prepared statements and the
+connection-string interface were restored for general use.
